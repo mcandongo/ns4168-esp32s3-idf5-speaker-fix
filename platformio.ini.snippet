@@ -1,0 +1,12 @@
+; PlatformIO snippet for ESP-IDF 5.2.1 on ESP32-S3
+[env:jc3248w535c_idf521]
+platform = espressif32@6.6.0
+board = 320x480
+framework = espidf
+monitor_speed = 115200
+
+; espressif32@6.6.0 resolves to ESP-IDF 5.2.1
+; (framework-espidf 3.50201.240515)
+
+build_flags =
+  -D CONFIG_FREERTOS_HZ=1000
